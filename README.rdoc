@@ -1,5 +1,11 @@
 = Detroit RSpec Tool
 
+== Moved into Detroit
+
+This repository's code and history are now in the Detroit repository,
+under {plugins/detroit-rspec}[https://github.com/detroit/detroit/tree/master/plugins/detroit-rspec]. Its release tags there are named detroit-rspec-VERSION.
+This repository is archived.
+
 
 == DESCRIPTION
 
